@@ -429,10 +429,10 @@
     tslib "^2.3.0"
     yargs "^18.0.0"
 
-"@angular/compiler@^21.2.6":
-  version "21.2.6"
-  resolved "https://registry.npmjs.org/@angular/compiler/-/compiler-21.2.6.tgz#3060747d3a4a2127cd3c23ec3d6f9d2af832ca00"
-  integrity sha512-shGkb/aAIPbG8oSYkVJ0msGlRdDVcJBVaUVx2KenMltifQjfLn5N8DFMAzOR6haaA3XeugFExxKqmvySjrVq+A==
+"@angular/compiler@^21.2.20":
+  version "21.2.20"
+  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-21.2.20.tgz#cb5dca9bc00d4bff6f86b8cdecb7c218fdd611f8"
+  integrity sha512-7UY4x+YOvDCUpiiVM1wEU9gIiME54vF9n+84FdaSL/6MxgHknkaB/R8iwNrfXwsHThzy4NKv+25UvlJrz9P7mg==
   dependencies:
     tslib "^2.3.0"
 
