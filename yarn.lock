@@ -408,10 +408,10 @@
     yargs "18.0.0"
     zod "4.3.6"
 
-"@angular/common@^21.2.6":
-  version "21.2.6"
-  resolved "https://registry.npmjs.org/@angular/common/-/common-21.2.6.tgz#916d3b47bb092eafabc5f34bed4845e42fd05318"
-  integrity sha512-2FcpZ1h6AZ4JwCIlnpHCYrbRTGQTOj/RFXkuX/qw7K6cFmJGfWFMmr++xWtHZEvUddfbR9hqDo+v1mkqEKE/Kw==
+"@angular/common@^21.2.20":
+  version "21.2.20"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-21.2.20.tgz#43183476d102b70f0bd5b726fa5aadbafce0a57a"
+  integrity sha512-TzUVfa4Asq/np3eStFX3Q6W+dPG7JDNtkj4XwTvRnSL0CN8pPe+wPHSo76awHFzYWcucxpZTmk2GUemeqxa4Yw==
   dependencies:
     tslib "^2.3.0"
 
